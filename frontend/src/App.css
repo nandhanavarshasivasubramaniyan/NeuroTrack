@@ -1,0 +1,80 @@
+
+.upload-card {
+  background: #131f32;
+  border: 1px solid #24344b;
+  border-radius: 12px;
+  padding: 25px;
+  margin-bottom: 25px;
+}
+
+.upload-card h3 {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: #35d0bd;
+  margin-bottom: 12px;
+}
+
+.upload-card p {
+  color: #aab8ca;
+  font-size: 13px;
+  margin-bottom: 15px;
+}
+
+.upload-card input {
+  display: block;
+  margin: 15px 0;
+  padding: 12px;
+  width: 100%;
+  background: #0b1220;
+  color: white;
+  border: 1px solid #34445b;
+  border-radius: 7px;
+}
+
+.upload-card label {
+  color: #aab8ca;
+  font-size: 13px;
+}
+
+.analyze-button {
+  background: #35bfae;
+  color: #071522;
+  padding: 12px 20px;
+  border: none;
+  border-radius: 7px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.analyze-button:disabled {
+  opacity: 0.6;
+  cursor: wait;
+}
+
+.error-message {
+  color: #ff7777 !important;
+  margin-top: 15px;
+}
+
+.empty-state {
+  height: 250px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 15px;
+  color: #8292a8;
+}
+
+.bispectrum-grid {
+  display: grid;
+  grid-template-columns: repeat(32, 1fr);
+  gap: 2px;
+  margin-top: 20px;
+}
+
+.bispectrum-grid div {
+  aspect-ratio: 1;
+  border-radius: 2px;
+}
